@@ -1,1 +1,1 @@
-Welcome to the blog wiki!
+# ここはアロー明和レーシングが様々な情報をご提供する場です。
